@@ -1,0 +1,15 @@
+{
+  "baseline": "Current price",
+  "scenarios": {
+    "Current price": {
+      "currency": "USD", "price": "12.50", "variable_cost": "4.25",
+      "fixed_cost": 100, "opening_cash": 150, "startup_cost": 50,
+      "units": [10, 20], "receipts": [0, 375], "capacity": 25
+    },
+    "Higher price, fewer sales": {
+      "currency": "USD", "price": "15.00", "variable_cost": "4.25",
+      "fixed_cost": 100, "opening_cash": 150, "startup_cost": 50,
+      "units": [8, 15], "receipts": [0, 345], "capacity": 25
+    }
+  }
+}
